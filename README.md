@@ -88,4 +88,4 @@ A comprehensive Universal Verification Methodology (UVM) testbench developed in 
     ├── axi_coverage.sv        # Functional covergroup collector
     ├── axi_agent.sv           # UVM Agent encapsulating Driver, Sqr, Mon
     ├── axi_env.sv             # UVM Environment integrating Agent & Scoreboard
-    └── axi_test_lib.sv        # Test definitions (Tests 1 - 34)
+    └── axi_test_collection.sv        # Test definitions (Tests 1 - 34)
