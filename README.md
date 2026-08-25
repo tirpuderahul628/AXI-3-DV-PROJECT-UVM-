@@ -6,7 +6,7 @@ A comprehensive Universal Verification Methodology (UVM) testbench developed in 
 
 ## 🚀 Project Highlights
 
-* **100% Functional & Code Coverage** achieved across all valid address spaces, transfer sizes, strobe assertions, and burst modes.
+* **100% Functional** achieved across all valid address spaces, transfer sizes, strobe assertions, and burst modes.
 * **34/34 Directed & Constrained-Random Test Cases Passed** with zero protocol violations or data mismatches.
 * **Self-Checking Scoreboard** with dynamic memory model, write strobe masking, and automated pass/fail report generation.
 
